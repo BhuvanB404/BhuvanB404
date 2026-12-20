@@ -1,52 +1,70 @@
-# Bhuvan B
+### 🌟 About Me ![](https://komarev.com/ghpvc/?username=BhuvanB404&label=Profile+views&style=for-the-badge&color=green)
 
-Systems and compiler engineering. Interested in compiler internals, GPU architectures, linkers, runtimes and operating systems.
+- Interested in **Compiler Engineering, Systems Programming and OS Internals**.
+- Working on compiler optimizations, static analysis, linkers and GPU compute.
+- Open-source contributor to Wild, RTEMS, CRIU, Open Robotics and KolibriOS.
+- Working with LLVM, Clang, Naga, Triton and GPU programming infrastructure.
+- ACM SIGPLAN-M Mentee.
+- Presented my work at IndiaFOSS 2026 and IICT 2026.
+- Always curious about how things work under the hood, from compiler IR and instruction selection to memory management and distributed runtimes.
 
-ACM SIGPLAN-M Mentee | Linux Foundation LiFT Scholar | Open Source Contributor
+---
 
-## Current Work
+## Tech Stack
 
-- Static analysis for bounds-check elimination in Naga, the WGSL shader compiler used by wgpu and Firefox's WebGPU implementation.
-- LLVM/Clang cross-toolchain for RTEMS, replacing GCC-specific components with Clang, LLD and compiler-rt.
-- Contributing to Wild, a linker written in Rust, working on linker scripts, ELF handling and symbol resolution.
+### Programming
+- C / C++
+- Rust
+- Python
+- Bash
+- WGSL
 
-## Open Source
+### Compilers & Systems
+- LLVM / Clang / LLD
+- Naga / wgpu
+- Triton
+- Linux / RTEMS
+- x86-64 / ARM / RISC-V
 
-| Project | Area of work |
-|---|---|
-| [Wild](https://github.com/wild-linker/wild) | Linker scripts and symbol handling |
-| [RTEMS](https://gitlab.rtems.org/rtems/rtos/rtems) | Shell environment variable expansion and LLVM toolchain bring-up |
-| [CRIU](https://github.com/checkpoint-restore/criu) | File descriptor handling during checkpoint and restore |
-| [DAVE](https://github.com/Field-Robotics-Lab/dave) | GPU compute backends for underwater sonar simulation |
-| [KolibriOS](https://github.com/KolibriOS/kolibrios) | Assembly codebase maintenance |
-| [OpenMS](https://github.com/OpenMS/OpenMS) | C++ codebase contributions |
+### Tools
+- GDB / QEMU
+- CMake / Meson / Ninja
+- Git
+- Docker / Podman
 
-## Selected Projects
+---
 
-- [Naga Bounds-Check Elimination](https://github.com/BhuvanB404/Static-Analysis-on-bounds-checking-for-NAGA-compiler): Conservative range analysis for removing redundant bounds checks in WGSL shaders.
-- [Triton Compiler Backend](https://github.com/Incharajayaram/segfault-triton-toyisa): Retargetable compiler backend for custom accelerator ISAs.
-- [RTEMS LLVM Toolchain](https://github.com/BhuvanB404/Rtems-llvm): LLVM-based cross-toolchain for RTEMS 7, with an ARM proof of concept tested on QEMU.
-- [DAVE GPU Backends](https://github.com/BhuvanB404/Dave-cuda-to-agnostic-port): Replacing CUDA-specific sonar calculations with wgpu/WGSL and SYCL compute backends.
-- [CHA-PASS](https://github.com/BhuvanB404/CHA-PASS): LLVM devirtualization pass using Class Hierarchy Analysis.
-- [Boop Compiler](https://github.com/BhuvanB404/C-Compiler): A small C-like compiler with lexical analysis, parsing, AST construction and LLVM IR generation.
-- [ZeroMesh](https://github.com/Soumyadipta-Banerjee/zeromesh): Distributed computing infrastructure.
+### 🌐 Find Me at:
 
-## Research and Talks
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhuvanb1408@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhuvan-b-2a8432312)
 
-- **RHPL 2026, IIT Delhi:** Static Analysis for Bounds-Check Elision in the Naga WGSL Compiler.
-- **IndiaFOSS 2026:** What LLVM Does Differently: CPU vs GPU.
-- **IICT 2026:** Research poster on static analysis and shader compiler optimization.
+# 📊 GitHub Stats:
 
-## Technical Interests
+<table>
+  <tr>
+    <td>
+      <img src="https://github-readme-streak-stats.herokuapp.com?user=BhuvanB404&theme=neon-palenight&hide_border=true&card_width=705">
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BhuvanB404&theme=2077">
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BhuvanB404&theme=aura_dark"></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BhuvanB404&theme=aura_dark"></td>
+  </tr>
+</table>
 
-Compilers, programming languages, static analysis, GPU computing, ELF linking, operating systems, distributed runtimes and computer architecture.
+### 🏆 Competitive Programming
 
-**Languages:** C, C++, Rust, Python, Bash, WGSL
-
-**Tools:** LLVM, Clang, LLD, GDB, QEMU, CMake, Linux, Git
-
-## Contact
-
-[Email](mailto:bhuvanb1408@gmail.com) · [LinkedIn](https://linkedin.com/in/bhuvan-b-2a8432312)
-
-![](https://komarev.com/ghpvc/?username=BhuvanB404&label=Profile+views&color=grey)
+<a href="https://codeforces.com/profile/BhuvanB">
+  <img src="https://img.shields.io/badge/Codeforces-1088-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+</a>
+<a href="https://www.codechef.com/users/BhuvanB404">
+  <img src="https://img.shields.io/badge/CodeChef-1512-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+</a>
